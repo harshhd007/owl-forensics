@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:31:05.306349+00:00",
+  "updatedAt": "2026-12-16T14:39:07.900612+00:00",
   "count": 23,
   "target": 25,
   "targetReached": false,
@@ -9,6 +9,24 @@
   ],
   "sourceErrors": [],
   "jobs": [
+    {
+      "id": "himalayas-https://himalayas.app/companies/frost-sullivan/jobs/independent-contractor-cybersecurity-market-research-analysts-6263241194",
+      "title": "Independent Contractor – Cybersecurity Market Research Analysts",
+      "company": "Frost & Sullivan",
+      "location": "Remote · India",
+      "description": "Position: Cybersecurity Market Research Analyst (Proficient in Japanese, Korean, or Mandarin) Engagement Type: Independent Contractor (12-Month Contract) Number of Openings: 2 Location: Remote / Asia Pacific (APAC) Contract Duration: 12 months Expected Start Date: January 2027 (Tentative) Project Assignment: Dedicated to a specific cybersecurity market intelligence project Work Arrangement: Remote, subject to project requirements Team Collaboration: Regular coordination with Frost & Sullivan 's APAC research team Compensation and Contract Terms: To be discussed based on the candidate's qualifications and experience About the Opportunity Frost & Sullivan is seeking two experienced and detail-oriented Cybersecurity Market Research Analysts to support a dedicated, 12-month market intelligence project covering key Asia-Pacific markets. The selected contractors will be responsible for conducting market research, developing market size and market share estimates, tracking competitive developments, and delivering quarterly market intelligence updates and client presentations. This opportunity is ideal for individuals with experience in cybersecurity market research, competitive intelligence, ICT industry analysis, or technology consulting. Key Responsibilities 1.Market Research and Analysis Conduct primary and secondary research on cybersecurity markets across Australia, Japan, Singapore, South Korea, Taiwan, and Hong Kong. Analyze market size, growth trends, competitive positioning, and market share developments. Monitor key industry developments, emerging technologies, regulatory changes, and market demand drivers. Identify and assess key cybersecurity vendors, their product portfolios, and competitive strategies. 2.Cybersecurity Technology Coverage Conduct research across the following cybersecurity segments: Network Security Security Service Edge (SSE) Identity and Access Management (IAM) Threat Intelligence Detection and Response 3.Market Sizing and Competitive Intelligence Develop and maintain market sizing and market share estimates using structured research methodologies. Analyze vendor revenues, market positioning, and competitive performance. Track quarterly changes in market dynamics and competitor market shares. Validate market estimates through multiple information sources and clearly document research assumptions. Identify key competitive developments and their implications for market participants. 4.Primary and Secondary Research Conduct interviews with cybersecurity vendors, channel partners, distributors, and industry experts. Collect and analyze publicly available company information, financial reports, industry publications, and market intelligence. Identify information gaps and develop reasonable, evidence-based estimates. Maintain research documentation and source references. Cross-check findings to ensure the reliability and consistency of research outputs. 2.5 Data Management, Reporting and Client Presentations Develop and update quarterly market intelligence trackers using Microsoft Excel. Ensure data accuracy, consistency, and comparability across markets and reporting periods. Prepare quarterly market analysis reports covering market size, market share, competitive developments, and key industry trends. Prepare and deliver quarterly presentations to the client, explaining key research findings, market trends, competitive dynamics, and market share movements. Present data-driven insights and respond to client questions during quarterly analyst briefing sessions. Support follow-up discussions and address client enquiries related to research findings and market estimates. Collaborate with Frost & Sullivan 's research team to ensure the quality and consistency of client deliverables. 2.6 Project Collaboration Work closely with Frost & Sullivan 's APAC research team. Coordinate research activities and deliverables according to agreed project timelines. Participate in regular project discussions and research reviews. Maintain strict confidentiality of client information and proprietary research data. Ensure timely completion of assigned research activities and deliverables. Required Qualifications Bachelor's degree in Business, Economics, Information Technology, Computer Science, or a related discipline, or equivalent relevant professional experience. Minimum 3 years of relevant experience in market research, competitive intelligence, cybersecurity industry analysis, or technology consulting. Good understanding of cybersecurity technologies, vendors, and market dynamics. Demonstrated experience in market sizing, market share analysis, or quantitative market research. Strong analytical skills and proficiency in Microsoft Excel. Ability to conduct independent research and synthesize information from multiple sources. Strong written and verbal communication skills in English. Strong presentation and communication skills, with the ability to confidently present complex market research findings to corporate clients in English. Ability to manage research assignments independently and meet agreed deadlines. Preferred Qualifications Previous experience with technology research or consulting firms. Familiarity with leading cybersecurity vendors and their competitive positioning. Experience conducting primary research interviews with technology vendors and industry experts. Understanding of cybersecurity market dynamics across APAC. Experience developing quarterly market trackers or competitive intelligence reports. Experience delivering research findings and market intelligence presentations to corporate clients. Proficiency in Japanese, Korean, or Mandarin would be an advantage. Expected Deliverables The contractors will contribute to the following deliverables: Quarterly Market Size and Market Share Analysis - Regular updates on cybersecurity market size and market share estimates. Excel-Based Market Intelligence Trackers -Market data files covering vendor-level analysis and competitive developments. Vendor and Competitor Analysis - Analysis of key vendors' market positioning, estimated revenues, and competitive performance. Primary Research and Supporting Documentation - Interviews with cybersecurity vendors and industry experts, including documentation of research findings. Market Trend Analysis and Quarterly Insights - Analysis of market trends, growth drivers, and changes in the competitive landscape. Quarterly client presentations (60 minutes per session) - Preparation of presentation materials, Delivery and explanation of key research findings and market analysis, Responses to client questions during presentation sessions. Supporting Materials for Client Discussions - Additional analysis and supporting materials required for client presentations and analyst discussions. Key Competencies for This Position The ideal candidates should demonstrate the following three core competencies: Market Sizing & Market Share Analysis: Ability to analyze vendor revenues and market data and develop reasonable, evidence-based market estimates. Cybersecurity Market Knowledge: Strong understanding of cybersecurity technologies, leading vendors, and competitive market dynamics. Client Presentation Skills: Ability to present quarterly research findings directly to clients and respond confidently to questions regarding research methodologies, market estimates, and competitive developments. Originally posted on Himalayas",
+      "summary": "Position: Cybersecurity Market Research Analyst (Proficient in Japanese, Korean, or Mandarin) Engagement Type: Independent Contractor (12-Month Contract) Number of Openings: 2 Location: Remote / Asia Pacific (APAC) Contract Duration: 12…",
+      "url": "https://himalayas.app/companies/frost-sullivan/jobs/independent-contractor-cybersecurity-market-research-analysts-6263241194?utm_source=api",
+      "source": "Himalayas",
+      "postedAt": "2026-12-15T23:09:41+00:00",
+      "employment": "Contractor",
+      "workplace": "Remote",
+      "salary": "",
+      "experience": "3 years",
+      "experienceMin": 3,
+      "experienceMax": 3,
+      "specialty": "Cybersecurity"
+    },
     {
       "id": "himalayas-https://himalayas.app/companies/frost-sullivan/jobs/independent-contractor-cybersecurity-market-research-analysts",
       "title": "Independent Contractor – Cybersecurity Market Research Analysts",
@@ -116,24 +134,6 @@
       "experienceMin": 3,
       "experienceMax": 99,
       "specialty": "Digital forensics"
-    },
-    {
-      "id": "himalayas-https://himalayas.app/companies/ford/jobs/lead-cloud-security-engineer",
-      "title": "Lead Cloud Security Engineer",
-      "company": "Ford",
-      "location": "Remote · India",
-      "description": "We are seeking a hands-on Lead Cloud Security Engineer to lead Cloud Security Posture Management (CSPM) activities across our cloud environments. The ideal candidate will have practical experience with at least one enterprise CSPM platform, with Wiz preferred , and the ability to independently lead initiatives from security assessment and risk prioritization through remediation and closure. This role requires strong technical knowledge of cloud security, hands-on problem-solving skills, and the ability to collaborate effectively with cloud infrastructure, application, DevOps, engineering, and security teams. The successful candidate will also be comfortable communicating cloud security risks and recommendations to both technical and business stakeholders across global teams Originally posted on Himalayas",
-      "summary": "We are seeking a hands-on Lead Cloud Security Engineer to lead Cloud Security Posture Management (CSPM) activities across our cloud environments. The ideal candidate will have practical experience with at least one enterprise CSPM…",
-      "url": "https://himalayas.app/companies/ford/jobs/lead-cloud-security-engineer?utm_source=api",
-      "source": "Himalayas",
-      "postedAt": "2026-12-12T12:27:37+00:00",
-      "employment": "Full Time",
-      "workplace": "Remote",
-      "salary": "",
-      "experience": "5+ years",
-      "experienceMin": 5,
-      "experienceMax": 99,
-      "specialty": "Cybersecurity"
     },
     {
       "id": "himalayas-https://himalayas.app/companies/ralliant/jobs/senior-cyber-defense-engineer",
