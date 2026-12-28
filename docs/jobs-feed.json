@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T10:33:15.815357+00:00",
-  "count": 20,
+  "updatedAt": "2026-12-28T11:58:32.236332+00:00",
+  "count": 19,
   "target": 25,
   "targetReached": false,
   "sources": [
@@ -8,6 +8,24 @@
   ],
   "sourceErrors": [],
   "jobs": [
+    {
+      "id": "himalayas-https://himalayas.app/companies/harris/jobs/sr-it-cyber-defense-analyst",
+      "title": "Sr IT Cyber Defense Analyst",
+      "company": "Harris",
+      "location": "Remote · India",
+      "description": "Senior IT Cyber Defense Analyst (Shift Lead) AI-Enabled Security Operations | 24/7 SOC Location: Remote – Pune/Baroda, India Department: IT Cybersecurity – Security Operations Center (SOC) Reports To: SOC Manager Work Schedule: 24/7 rotational shifts About the Role We are seeking an experienced Senior IT Cyber Defense Analyst (Shift Lead) to lead day-to-day SOC operations, oversee security investigations, coordinate incident response, and mentor SOC analysts. The ideal candidate will bring strong SIEM/EDR expertise, advanced threat investigation skills, and hands-on experience using AI/LLM tools and automation to improve SOC efficiency and detection capabilities. Key Responsibilities Lead SOC shift operations, prioritize alerts, manage escalations, and ensure timely handovers and SLA adherence. Investigate complex incidents involving phishing, malware, ransomware, compromised accounts, endpoint threats, and suspicious network activity. Conduct threat hunting, correlate security telemetry, and map attacker behavior to the MITRE ATT&CK framework. Develop, optimize, and troubleshoot SIEM queries, analytics rules, and detection use cases using Microsoft Sentinel and KQL. Use approved AI/LLM tools for alert triage, investigation assistance, threat intelligence enrichment, KQL development, incident reporting, and workflow automation; independently validate AI-generated outputs. Automate repetitive SOC tasks using Python, PowerShell, APIs, or SOAR capabilities. Mentor analysts, improve investigation quality, reduce false positives, and maintain accurate incident documentation and audit-ready evidence. Coordinate with Incident Response, IT, Endpoint, Network, and Cloud teams to support containment, remediation, and recovery. Required Skills and Qualifications Bachelor’s degree in Cybersecurity, Information Technology, Computer Science, or equivalent practical experience. 5+ years of experience in SOC, cyber defense, or incident response, including shift leadership, incident coordination, or analyst mentoring. Strong hands-on experience with SIEM, EDR/XDR, incident investigation, and threat detection. Proficiency in Microsoft Sentinel and KQL; experience with Microsoft Defender, CrowdStrike, or similar security platforms. Strong understanding of networking, Windows/Linux, identity security, email threats, and MITRE ATT&CK. Mandatory practical AI/LLM proficiency, including prompt engineering, AI-assisted investigations, validation of AI-generated queries/scripts, and awareness of hallucinations, prompt injection, and data privacy risks. Scripting or automation experience using Python, PowerShell, APIs, or SOAR tools. Strong analytical, communication, decision-making, and team leadership skills; willingness to work in a 24/7 rotational shift environment. Preferred Qualifications Certifications such as Microsoft SC-200, CompTIA CySA+, GCIH, or relevant SIEM/EDR vendor certifications. Experience in proactive threat hunting, detection engineering, cloud security, and SOC process improvement. What Success Looks Like Effective shift leadership and timely, high-quality incident handling. Improved detection coverage, investigation efficiency, and reduced false positives. Practical adoption of AI and automation to reduce repetitive work while maintaining security, accuracy, and human oversight. Strong analyst development, documentation, and operational consistency. Originally posted on Himalayas",
+      "summary": "Senior IT Cyber Defense Analyst (Shift Lead) AI-Enabled Security Operations | 24/7 SOC Location: Remote – Pune/Baroda, India Department: IT Cybersecurity – Security Operations Center (SOC) Reports To: SOC Manager Work Schedule: 24/7…",
+      "url": "https://himalayas.app/companies/harris/jobs/sr-it-cyber-defense-analyst?utm_source=api",
+      "source": "Himalayas",
+      "postedAt": "2026-12-27T19:31:04+00:00",
+      "employment": "Full Time",
+      "workplace": "Remote",
+      "salary": "",
+      "experience": "5+ years",
+      "experienceMin": 5,
+      "experienceMax": 99,
+      "specialty": "Digital forensics"
+    },
     {
       "id": "himalayas-https://himalayas.app/companies/crowdstrike/jobs/services-sales-manager-incident-response-triage-remote-ind",
       "title": "Services Sales Manager - Incident Response Triage (Remote, IND)",
@@ -331,42 +349,6 @@
       "experienceMin": 3,
       "experienceMax": 3,
       "specialty": "Cybersecurity"
-    },
-    {
-      "id": "himalayas-https://himalayas.app/companies/zerorisk-labs/jobs/cyber-security-intern",
-      "title": "Cyber Security Intern",
-      "company": "ZeroRisk Labs",
-      "location": "Remote · India",
-      "description": "This is a remote position. ZeroRisk Labs is looking for Cybersecurity Interns to join its security team and gain hands-on exposure to real-world cybersecurity practices. The internship will provide opportunities to work with security professionals across areas such as vulnerability assessment, penetration testing, web application security, network security, security research, and cybersecurity operations. Interns may assist with security assessments, vulnerability identification, documentation, research, testing, and other cybersecurity projects under appropriate guidance and supervision. This is a hands-on learning opportunity for candidates looking to build practical cybersecurity skills and gain industry experience. Requirements Currently pursuing a degree in Cybersecurity, Computer Science, Information Technology, or a related field , OR Graduated within the last 6 months Basic understanding of cybersecurity and information security concepts Familiarity with Linux, networking, and web technologies Basic understanding of OWASP and common web vulnerabilities Familiarity with tools such as Burp Suite, Nmap, Wireshark , or similar tools is an advantage Strong interest in cybersecurity, penetration testing, vulnerability research, or offensive security Good analytical and problem-solving skills Willingness to learn and work on practical security projects Eligibility: Students currently enrolled in a relevant degree program and graduates who completed their degree within the past 6 months only. Benefits Hands-on exposure to real-world cybersecurity projects Practical experience in vulnerability assessment and security testing Mentorship and guidance from cybersecurity professionals Opportunity to develop practical security research and technical skills Exposure to industry-standard security tools and methodologies Certificate of internship upon successful completion Opportunity to demonstrate skills through practical assignments and projects Potential opportunity for future roles based on performance and organizational requirements Originally posted on Himalayas",
-      "summary": "This is a remote position. ZeroRisk Labs is looking for Cybersecurity Interns to join its security team and gain hands-on exposure to real-world cybersecurity practices. The internship will provide opportunities to work with security…",
-      "url": "https://himalayas.app/companies/zerorisk-labs/jobs/cyber-security-intern?utm_source=api",
-      "source": "Himalayas",
-      "postedAt": "2026-12-14T01:06:55+00:00",
-      "employment": "Intern",
-      "workplace": "Remote",
-      "salary": "",
-      "experience": "Internship / fresher",
-      "experienceMin": 0,
-      "experienceMax": 0,
-      "specialty": "Cybersecurity"
-    },
-    {
-      "id": "himalayas-https://himalayas.app/companies/mercor/jobs/information-security-analyst",
-      "title": "Information Security Analyst",
-      "company": "Mercor",
-      "location": "Remote · India",
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Cybersecurity Expert Type: Contract Compensation: $1,750–$2,150 total Location: Remote Role Responsibilities Review and evaluate AI-generated outputs related to threat analysis, vulnerability assessment, and security architecture recommendations. Create realistic scenarios based on cybersecurity workflows such as incident response runbooks, threat hunting queries, and penetration testing reports. Annotate, label, and validate data across cybersecurity use cases like CVE classification accuracy and SIEM alert triage . Provide structured feedback on AI accuracy in areas such as cybersecurity frameworks (NIST CSF, MITRE ATT&CK) and threat intelligence standards (STIX/TAXII). Collaborate asynchronously with research teams to refine evaluation frameworks for cybersecurity AI. Qualifications Must-Have 3+ years of professional experience in cybersecurity at an enterprise organization, MSSP, consultancy, or government/defense environment. Background in areas such as SOC analysis, incident response (DFIR), penetration testing, threat intelligence, or security architecture. Strong analytical thinking and ability to translate security operations into structured evaluation tasks. Clear written communication and attention to detail. Preferred Professional certifications like CISSP , CISM , CEH , OSCP , GIAC certifications , Security+ . Compensation & Legal Task Completion Pay: Competitive and based on task quality. Performance Bonus: Weekly bonus incentive for top performers. Hourly Opportunity: Transition to hourly compensation for sustained quality. Application Process (Takes 20–30 mins to complete) Upload resume AI interview based on your resume Submit form Resources & Support For details about the interview process and platform information, please check: For any help or support, reach out to: PS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity. Originally posted on Himalayas",
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack…",
-      "url": "https://himalayas.app/companies/mercor/jobs/information-security-analyst?utm_source=api",
-      "source": "Himalayas",
-      "postedAt": "2026-12-13T17:00:42+00:00",
-      "employment": "Full Time",
-      "workplace": "Remote",
-      "salary": "",
-      "experience": "3+ years",
-      "experienceMin": 3,
-      "experienceMax": 99,
-      "specialty": "Digital forensics"
     }
   ]
 }
