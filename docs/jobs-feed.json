@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T11:19:43.393996+00:00",
-  "count": 15,
+  "updatedAt": "2027-01-01T11:31:04.948545+00:00",
+  "count": 16,
   "target": 25,
   "targetReached": false,
   "sources": [
@@ -8,6 +8,24 @@
   ],
   "sourceErrors": [],
   "jobs": [
+    {
+      "id": "himalayas-https://himalayas.app/companies/mercor/jobs/ai-red-team-specialist-remote-upto-22-hr-8636571503",
+      "title": "AI Red Team Specialist - Remote | Upto $22/hr",
+      "company": "Mercor",
+      "location": "Remote · India",
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts — English & Marathi Type: Contract Compensation: $20–$22/hour Location: Remote Role Responsibilities Red team conversational AI models and agents to identify jailbreaks, prompt injections, misuse cases, and bias exploitation. Generate high-quality human data by annotating failures, classifying vulnerabilities, and flagging systemic risks. Apply structure by following taxonomies, benchmarks, and playbooks to ensure consistent testing. Document reproducibly by producing reports, datasets, and attack cases for customer action. Qualifications Must-Have Fluent in English and Marathi . Prior experience in red teaming (AI adversarial work, cybersecurity, socio-technical probing). Ability to explain risks clearly to technical and non-technical stakeholders. Adaptable and able to thrive across projects and customers. Preferred Experience with Adversarial ML : jailbreak datasets, prompt injection, RLHF/DPO attacks, model extraction. Background in Cybersecurity : penetration testing, exploit development, reverse engineering. Expertise in socio-technical risk: harassment/disinfo probing, abuse analysis, conversational AI testing. Creative probing skills: psychology, acting, writing for unconventional adversarial thinking. Application Process (Takes 20–30 mins to complete) Upload resume AI interview based on your resume Submit form Resources & Support For details about the interview process and platform information, please check: For any help or support, reach out to: PS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity. Originally posted on Himalayas",
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack…",
+      "url": "https://himalayas.app/companies/mercor/jobs/ai-red-team-specialist-remote-upto-22-hr-8636571503?utm_source=api",
+      "source": "Himalayas",
+      "postedAt": "2026-12-31T19:35:36+00:00",
+      "employment": "Contractor",
+      "workplace": "Remote",
+      "salary": "USD 20–22 hourly",
+      "experience": "2–5 years",
+      "experienceMin": 2,
+      "experienceMax": 5,
+      "specialty": "Cybersecurity"
+    },
     {
       "id": "himalayas-https://himalayas.app/companies/aqilea/jobs/soc-analyst-security-operations-engineer",
       "title": "SOC Analyst / Security Operations Engineer",
